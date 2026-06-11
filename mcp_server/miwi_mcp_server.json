@@ -1,0 +1,9 @@
+{
+  "name": "miwi",
+  "description": "MiWi IEEE 802.15.4 Mesh project – source navigation, config editing, API reference, build automation",
+  "command": "python",
+  "args": ["miwi_mcp_server.py"],
+  "cwd": "${workspaceFolder}/mcp_server",
+  "env": {},
+  "repository": "https://github.com/vivkum/miwi-mesh"
+}

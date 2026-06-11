@@ -1,0 +1,33 @@
+# Atmel Studio build output
+*.o
+*.d
+*.elf
+*.hex
+*.map
+*.lss
+*.srec
+*.bin
+Debug/
+Release/
+*.cproj.bak
+*.atsuo
+
+# Config backups created by MCP server
+*.bak
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+*.swp
+*~

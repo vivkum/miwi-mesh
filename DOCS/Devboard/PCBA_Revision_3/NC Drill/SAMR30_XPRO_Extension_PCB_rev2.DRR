@@ -1,0 +1,27 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: SAMR30_XPRO_Extension.PcbDoc   28-11-2018  08:19:44 PM
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer LF-signals to Bottom Layer LF-signals
+ASCII RoundHoles File : SAMR30_XPRO_Extension-RoundHoles.TXT
+ASCII SlotHoles File : SAMR30_XPRO_Extension-SlotHoles.TXT
+EIA File   : SAMR30_XPRO_Extension.DRL
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      12mil (0.3mm)                                             Round             295       PTH        28.15inch (715.04mm)
+T2      12mil (0.305mm)                                           Round             10        PTH        1.06inch (26.95mm)
+T3      20mil (0.5mm)                                             Slot              2         PTH        0.71inch (17.92mm)
+T4      21mil (0.54mm)                                            Slot              2         PTH        0.38inch (9.53mm)
+T5      26mil (0.65mm)                                            Round             10        PTH        0.51inch (13.00mm)
+T6      39mil (1mm)                                               Round             20        PTH        2.67inch (67.84mm)
+T7      40mil (1.02mm)                                            Round             7         PTH        0.65inch (16.61mm)
+T8      59mil (1.5mm)                                             Round             1         PTH        0.00inch (0.00mm)
+T9      63mil (1.6mm)                                             Round             4         PTH        0.60inch (15.24mm)
+T10     106mil (2.7mm)                                            Round             1         PTH        0.00inch (0.00mm)
+T11     22mil (0.55mm)                                            Round             2         NPTH       0.16inch (4.00mm)
+T12     79mil (2mm)                                               Round             2         NPTH       0.60inch (15.24mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              356
+
+Total Processing Time (hh:mm:ss) : 00:00:00
